@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1180" height="320" viewBox="0 0 1180 320" role="img" aria-label="DreamOS, Educational 32-bit x86 operating system">
+  <defs>
+    <pattern id="grid" width="26" height="26" patternUnits="userSpaceOnUse"><path d="M26 0H0v26" fill="none" stroke="#324150" stroke-opacity=".38"/></pattern>
+    <linearGradient id="base"><stop stop-color="#111922"/><stop offset="1" stop-color="#090e16"/></linearGradient>
+    <radialGradient id="glow"><stop stop-color="#b29aff" stop-opacity=".19"/><stop offset="1" stop-color="#b29aff" stop-opacity="0"/></radialGradient>
+    <clipPath id="frame"><rect x="10" y="10" width="1160" height="300" rx="24"/></clipPath>
+  </defs>
+  <g clip-path="url(#frame)">
+    <rect x="10" y="10" width="1160" height="300" fill="url(#base)"/>
+    <rect x="770" y="10" width="400" height="300" fill="url(#grid)"/>
+    <ellipse cx="970" cy="160" rx="196" ry="150" fill="url(#glow)"/>
+    <circle cx="970" cy="160" r="110" fill="none" stroke="#b29aff" stroke-opacity=".24" stroke-dasharray="3 9"/>
+    <circle cx="970" cy="160" r="88" fill="none" stroke="#b29aff" stroke-opacity=".19"/>
+    <path d="M803 160h44m245 0h44M970 26v23m0 222v23" stroke="#b29aff" stroke-opacity=".58"/>
+    <g fill="none" stroke="#b29aff" stroke-width="4.4" stroke-linecap="round" stroke-linejoin="round">
+      <rect x="914" y="114" width="112" height="77" rx="10" fill="#1d1930"/>
+      <path d="m932 135 13 12-13 12m24 4h26m-36 28v15m48-15v15m-62 0h76"/>
+      <path d="M1007 97v18m-9-9h18m-112 61v16m-8-8h16" stroke-width="3"/>
+      <circle cx="1011" cy="129" r="2"/>
+    </g>
+    <path d="M58 66h36" stroke="#b29aff" stroke-width="3"/>
+    <text x="108" y="72" fill="#b29aff" font-family="Consolas,monospace" font-size="18" letter-spacing="2.3">04 / SYSTEMS LAB</text>
+    <text x="54" y="179" fill="#f0f3f7" font-family="Georgia,serif" font-style="italic" font-weight="700" font-size="81">DreamOS</text>
+    <text x="60" y="230" fill="#acbac8" font-family="Consolas,monospace" font-size="20">32-bit x86  /  Kernel shell  /  Memory labs</text>
+    <path d="M59 267h660" stroke="#394958" stroke-width="1"/>
+    <circle cx="60" cy="267" r="3" fill="#b29aff"/>
+  </g>
+  <rect x="10.5" y="10.5" width="1159" height="299" rx="24" fill="none" stroke="#3b4959"/>
+</svg>
